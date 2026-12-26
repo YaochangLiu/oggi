@@ -126,7 +126,7 @@ Run `python -m unittest discover -s tests -p test_tbtools_inventory.py` after ed
 | store:108 | P00510-Mine Sweep Game | Misc | Standalone Rust | TXT (title or ID/URL + optional label) | HTML | — | Unverified | blocked | No independent parity implementation | — |
 | store:109 | P00520-Batch Paper Fetch | Misc | network / local reports | TXT (arXiv / PLOS ONE) | ZIP (manifest.tsv, optional PDF) | curl | Unverified | blocked | No shared TBtools-II reference fixture verified | — |
 | store:110 | P00521-Paper PDF Word Frequency | Misc | Standalone Rust | PDF / ZIP | TSV (word, count) | — | Unverified | blocked | No shared TBtools-II reference fixture verified | — |
-| oggi:table-transpose | TableTools.transpose | Bridge | Standalone Rust | TSV | TSV | — | BSD-2-Clause | blocked | Legacy bridge only, shared reference comparison needed | — |
+| oggi:table-transpose | TableTools.transpose | Bridge | Standalone Rust | TSV | TSV | — | BSD-2-Clause | blocked | Native command available. Original TableTools fixture still required | — |
 | oggi:table-melt | TableTools.melt | Bridge | Standalone Rust | Wide TSV | TSV (ID, variable, value) | — | BSD-2-Clause | blocked | Legacy bridge only, shared reference comparison needed | — |
 | oggi:table-cast | TableTools.castLongToWide | Bridge | Standalone Rust | Three-column TSV | TSV | — | BSD-2-Clause | blocked | Legacy bridge only, shared reference comparison needed | — |
 | oggi:matrix-heatmap | tbtools-heatmap | Bridge | Standalone Rust | TSV | SVG, PNG or PDF | OS fonts for PNG/PDF | BSD-2-Clause | blocked | Legacy bridge only, shared reference comparison needed | — |
