@@ -128,7 +128,7 @@ Run `python -m unittest discover -s tests -p test_tbtools_inventory.py` after ed
 | store:110 | P00521-Paper PDF Word Frequency | Misc | Standalone Rust | PDF / ZIP | TSV (word, count) | — | Unverified | blocked | No shared TBtools-II reference fixture verified | — |
 | oggi:table-transpose | TableTools.transpose | Bridge | Standalone Rust | TSV | TSV | — | BSD-2-Clause | blocked | Native command available. Original TableTools fixture still required | — |
 | oggi:table-melt | TableTools.melt | Bridge | Standalone Rust | Wide TSV | TSV (ID, variable, value) | — | BSD-2-Clause | blocked | Native command available. Original TableTools fixture still required | — |
-| oggi:table-cast | TableTools.castLongToWide | Bridge | Standalone Rust | Three-column TSV | TSV | — | BSD-2-Clause | blocked | Legacy bridge only, shared reference comparison needed | — |
+| oggi:table-cast | TableTools.castLongToWide | Bridge | Standalone Rust | Three-column TSV | TSV | — | BSD-2-Clause | blocked | Native command available. Original TableTools fixture still required | — |
 | oggi:matrix-heatmap | tbtools-heatmap | Bridge | Standalone Rust | TSV | SVG, PNG or PDF | OS fonts for PNG/PDF | BSD-2-Clause | blocked | Legacy bridge only, shared reference comparison needed | — |
 | oggi:plant-go-slim | Plant GO Slim | Add-on | Standalone Rust | ID and annotations (TSV) | TSV | — | BSD-2-Clause / GO data CC BY 4.0 | done | ReportCore 29833ec shared fixture matched. Coverage limited to the tested cases | — |
 | oggi:kegg-ko-counts | KEGG KO Counts | Add-on | Standalone Rust | ID and annotations (TSV) | TSV | — | BSD-2-Clause | done | ReportCore 29833ec shared fixture matched. Coverage limited to the tested cases | — |
