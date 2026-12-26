@@ -132,4 +132,4 @@ Run `python -m unittest discover -s tests -p test_tbtools_inventory.py` after ed
 | oggi:matrix-heatmap | tbtools-heatmap | Bridge | Standalone Rust | TSV | SVG, PNG or PDF | OS fonts for PNG/PDF | BSD-2-Clause | blocked | Legacy bridge only, shared reference comparison needed | — |
 | oggi:plant-go-slim | Plant GO Slim | Add-on | Standalone Rust | ID and annotations (TSV) | TSV | — | BSD-2-Clause / GO data CC BY 4.0 | blocked | Native implementation and ReportCore comparison needed | — |
 | oggi:kegg-ko-counts | KEGG KO Counts | Add-on | Standalone Rust | ID and annotations (TSV) | TSV | — | BSD-2-Clause | blocked | Native implementation and ReportCore comparison needed | — |
-| oggi:busco-review | BUSCO Review | Add-on | Standalone Rust | BUSCO full_table.tsv | TSV | — | BSD-2-Clause | blocked | Native implementation and ReportCore comparison needed | — |
+| oggi:busco-review | BUSCO Review | Add-on | Standalone Rust | BUSCO full_table.tsv | TSV | — | BSD-2-Clause | done | ReportCore 29833ec shared fixture matched. Coverage limited to the tested cases | — |
